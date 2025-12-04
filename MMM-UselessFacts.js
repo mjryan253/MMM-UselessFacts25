@@ -1,6 +1,6 @@
 Module.register("MMM-UselessFacts", {
     defaults: {
-        updateInterval: 600000, // 10 Minutes
+        updateInterval: 900000, // 15 minutes
         fadeSpeed: 4000,
         language: "en" // Default, Change in Config
     },
